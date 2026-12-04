@@ -192,3 +192,6 @@ El sistema modela una estructura de datos relacional para la administración int
 
 
 * Un contrato de alquiler genera una serie de pagos periódicos (cuotas/mensualidades), pero cada pago queda imputado a un único contrato.
+
+
+<img width="960" height="1280" alt="16" src="https://github.com/user-attachments/assets/45c45df7-6b9f-4a08-b9da-8ff5c10ea65b" />
